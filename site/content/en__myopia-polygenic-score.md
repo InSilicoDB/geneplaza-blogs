@@ -9,6 +9,7 @@ tags: ["post", "myopia", "short-sightedness", "polygenic score", "PGS001994"]
 app_id: 101
 study: "Privé F et al., American Journal of Human Genetics 2022 (PGS001994)"
 source: original
+endnote: "This app compares your DNA score with the 1000 Genomes people of similar ancestry. It does not give your position in the original study. The score is not a diagnosis, and it is not medical advice."
 layout: article.njk
 permalink: "blog/en/myopia-polygenic-score/index.html"
 ---

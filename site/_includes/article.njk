@@ -75,9 +75,13 @@ hr{border:0;border-top:1px solid var(--line);margin:2.6rem 0}
   {{ content | safe }}
 
   <div class="endnote">
+    {%- if endnote %}
+    {{ endnote }}
+    {%- else %}
     Scores in GenePlaza apps tell you what your result <b>would have been if you had
     participated in the original study</b>, within that cohort. They are not a statement
     that your personal risk is raised or lowered, and they are not medical advice.
+    {%- endif %}
   </div>
 </article>
 {% endblock %}

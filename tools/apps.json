@@ -560,6 +560,19 @@
     "url": "https://www.geneplaza.com/app-store/101"
   },
   {
+    "id": "102",
+    "title": "Intelligence PGS",
+    "study": "GenePlaza",
+    "institution": "GenePlaza",
+    "category": [
+      "behaviour"
+    ],
+    "price": null,
+    "short_description": "",
+    "long_description": "",
+    "url": "https://www.geneplaza.com/app-store/102"
+  },
+  {
     "id": "10000",
     "title": "Neolithic Age Beginner DNA Package",
     "study": "Anath Genomic Consultants AB",
