@@ -561,16 +561,42 @@
   },
   {
     "id": "102",
-    "title": "Intelligence PGS",
+    "title": "Intelligence PGS ",
     "study": "GenePlaza",
     "institution": "GenePlaza",
     "category": [
       "behaviour"
     ],
-    "price": null,
-    "short_description": "",
-    "long_description": "",
+    "price": 800,
+    "short_description": "Three intelligence polygenic scores from published studies (Jung 2024, Hatoum 2022, Savage 2018), compared with an ancestry-matched reference population. Upload your DNA file to get your percentiles, interactive charts and a printable report. For education and entertainment only. It is not a measure of intelligence or a medical test.",
+    "long_description": "Discover your intelligence polygenic scores: three genetic scores built from published studies of intelligence (PGS004427, Jung et al. 2024, PGS003724, Hatoum et al. 2022, and Savage et al. 2018). They show where your DNA places you within an ancestry-matched reference population. Upload your existing DNA file to get a percentile for each score, interactive distribution charts, a side-by-side comparison of the three scores and a printable report. For education and entertainment only. It is not a measure of intelligence or of any ability, and it is not a medical or diagnostic test.",
     "url": "https://www.geneplaza.com/app-store/102"
+  },
+  {
+    "id": "103",
+    "title": "Archaic DNA",
+    "study": "GenePlaza",
+    "institution": "GenePlaza",
+    "category": [
+      "appearence"
+    ],
+    "price": 499,
+    "short_description": "How much Neanderthal and Denisovan DNA is in your genome? Find the ancient human pieces that you carry, and see how you compare with people from five world regions.",
+    "long_description": "Tens of thousands of years ago, the ancestors of people outside Africa met two other human groups: the Neanderthals and the mysterious Denisovans. They had children together, and small pieces of their DNA are still in our genomes today. This app searches your DNA for these archaic pieces. It uses more than 214,000 archaic DNA sites from a peer-reviewed study (Browning et al., Cell 2018), and we checked the Neanderthal result against an independent method on 520 people. You get your Neanderthal and Denisovan percent, the number of archaic DNA letters that you carry, and a comparison with African, American, East Asian, European and South Asian populations. You also meet your archaic relatives: who they were, where they lived, and what they left in people today.",
+    "url": "https://www.geneplaza.com/app-store/103"
+  },
+  {
+    "id": "104",
+    "title": "Your Height Genes",
+    "study": "GenePlaza",
+    "institution": "GenePlaza",
+    "category": [
+      "appearence"
+    ],
+    "price": 399,
+    "short_description": "How much do your genes push your height up or down? Compare 12,111 height variants in your DNA with people of your own ancestry.",
+    "long_description": "Height is one of the most heritable human traits. Thousands of small DNA differences each change it by a fraction of a centimetre. This app reads 12,111 of these variants in your DNA. They come from one of the largest genetic studies ever done: the GIANT consortium studied 5.4 million people (Yengo et al., Nature 2022). From these variants, we calculate your genetic height score. Then we compare it with people of your own ancestry in the 1000 Genomes Project. You get your result in centimetres and as a percentile, and a range that shows how much real height can differ. A skyline shows how much each chromosome pushes you up or down, with the strongest variants. We show the limits openly: the variants that we found, the variants that are missing and why, and how much of height the score can explain (about 40% in Europeans, less in other ancestries). Your real height also depends on food, health, childhood and many genes that are not in the score. For entertainment and curiosity only.",
+    "url": "https://www.geneplaza.com/app-store/104"
   },
   {
     "id": "10000",
